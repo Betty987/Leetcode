@@ -10,6 +10,7 @@ This is a repository for my submissions to leet code
 |  |
 | ------- |
 | [0072-edit-distance](https://github.com/Betty987/Leetcode/tree/master/0072-edit-distance) |
+| [0242-valid-anagram](https://github.com/Betty987/Leetcode/tree/master/0242-valid-anagram) |
 | [1537-maximum-score-after-splitting-a-string](https://github.com/Betty987/Leetcode/tree/master/1537-maximum-score-after-splitting-a-string) |
 | [2059-unique-length-3-palindromic-subsequences](https://github.com/Betty987/Leetcode/tree/master/2059-unique-length-3-palindromic-subsequences) |
 | [2465-shifting-letters-ii](https://github.com/Betty987/Leetcode/tree/master/2465-shifting-letters-ii) |
@@ -35,9 +36,14 @@ This is a repository for my submissions to leet code
 ## Hash Table
 |  |
 | ------- |
+| [0242-valid-anagram](https://github.com/Betty987/Leetcode/tree/master/0242-valid-anagram) |
 | [2059-unique-length-3-palindromic-subsequences](https://github.com/Betty987/Leetcode/tree/master/2059-unique-length-3-palindromic-subsequences) |
 ## Bit Manipulation
 |  |
 | ------- |
 | [2059-unique-length-3-palindromic-subsequences](https://github.com/Betty987/Leetcode/tree/master/2059-unique-length-3-palindromic-subsequences) |
+## Sorting
+|  |
+| ------- |
+| [0242-valid-anagram](https://github.com/Betty987/Leetcode/tree/master/0242-valid-anagram) |
 <!---LeetCode Topics End-->
