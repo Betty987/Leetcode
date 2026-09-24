@@ -9,6 +9,7 @@ This is a repository for my submissions to leet code
 ## String
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/Betty987/Leetcode/tree/master/0020-valid-parentheses) |
 | [0072-edit-distance](https://github.com/Betty987/Leetcode/tree/master/0072-edit-distance) |
 | [0242-valid-anagram](https://github.com/Betty987/Leetcode/tree/master/0242-valid-anagram) |
 | [1537-maximum-score-after-splitting-a-string](https://github.com/Betty987/Leetcode/tree/master/1537-maximum-score-after-splitting-a-string) |
@@ -62,4 +63,12 @@ This is a repository for my submissions to leet code
 |  |
 | ------- |
 | [0594-longest-harmonious-subsequence](https://github.com/Betty987/Leetcode/tree/master/0594-longest-harmonious-subsequence) |
+## Stack
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/Betty987/Leetcode/tree/master/0020-valid-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/Betty987/Leetcode/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
