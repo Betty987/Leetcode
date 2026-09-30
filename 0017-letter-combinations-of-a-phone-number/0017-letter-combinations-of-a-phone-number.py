@@ -32,3 +32,15 @@ class Solution(object):
 
         backtrack(0, "")
         return result
+
+
+# def main():
+#     digits = "23"
+#     solution = Solution()
+#     print("Question 3: Letter Combinations of a Phone Number")
+#     print(f'Input: digits = "{digits}"')
+#     print(f"Output: {solution.letterCombinations(digits)}")
+
+
+# if __name__ == "__main__":
+#     main()
