@@ -12,6 +12,7 @@ This is a repository for my submissions to leet code
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Betty987/Leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0020-valid-parentheses](https://github.com/Betty987/Leetcode/tree/master/0020-valid-parentheses) |
 | [0072-edit-distance](https://github.com/Betty987/Leetcode/tree/master/0072-edit-distance) |
+| [0125-valid-palindrome](https://github.com/Betty987/Leetcode/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/Betty987/Leetcode/tree/master/0242-valid-anagram) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Betty987/Leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/Betty987/Leetcode/tree/master/1209-remove-all-adjacent-duplicates-in-string-ii) |
@@ -113,6 +114,7 @@ This is a repository for my submissions to leet code
 ## Two Pointers
 |  |
 | ------- |
+| [0125-valid-palindrome](https://github.com/Betty987/Leetcode/tree/master/0125-valid-palindrome) |
 | [0287-find-the-duplicate-number](https://github.com/Betty987/Leetcode/tree/master/0287-find-the-duplicate-number) |
 ## Binary Search
 |  |
