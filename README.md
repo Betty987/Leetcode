@@ -34,6 +34,7 @@ This is a repository for my submissions to leet code
 ## Array
 |  |
 | ------- |
+| [0162-find-peak-element](https://github.com/Betty987/Leetcode/tree/master/0162-find-peak-element) |
 | [0219-contains-duplicate-ii](https://github.com/Betty987/Leetcode/tree/master/0219-contains-duplicate-ii) |
 | [0287-find-the-duplicate-number](https://github.com/Betty987/Leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0594-longest-harmonious-subsequence](https://github.com/Betty987/Leetcode/tree/master/0594-longest-harmonious-subsequence) |
@@ -113,6 +114,7 @@ This is a repository for my submissions to leet code
 ## Binary Search
 |  |
 | ------- |
+| [0162-find-peak-element](https://github.com/Betty987/Leetcode/tree/master/0162-find-peak-element) |
 | [0287-find-the-duplicate-number](https://github.com/Betty987/Leetcode/tree/master/0287-find-the-duplicate-number) |
 ## Pigeonhole Principle
 |  |
