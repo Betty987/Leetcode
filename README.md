@@ -37,6 +37,7 @@ This is a repository for my submissions to leet code
 ## Array
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/Betty987/Leetcode/tree/master/0011-container-with-most-water) |
 | [0162-find-peak-element](https://github.com/Betty987/Leetcode/tree/master/0162-find-peak-element) |
 | [0219-contains-duplicate-ii](https://github.com/Betty987/Leetcode/tree/master/0219-contains-duplicate-ii) |
 | [0287-find-the-duplicate-number](https://github.com/Betty987/Leetcode/tree/master/0287-find-the-duplicate-number) |
@@ -117,6 +118,7 @@ This is a repository for my submissions to leet code
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Betty987/Leetcode/tree/master/0005-longest-palindromic-substring) |
+| [0011-container-with-most-water](https://github.com/Betty987/Leetcode/tree/master/0011-container-with-most-water) |
 | [0125-valid-palindrome](https://github.com/Betty987/Leetcode/tree/master/0125-valid-palindrome) |
 | [0287-find-the-duplicate-number](https://github.com/Betty987/Leetcode/tree/master/0287-find-the-duplicate-number) |
 ## Binary Search
@@ -136,4 +138,8 @@ This is a repository for my submissions to leet code
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Betty987/Leetcode/tree/master/0005-longest-palindromic-substring) |
+## Greedy
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/Betty987/Leetcode/tree/master/0011-container-with-most-water) |
 <!---LeetCode Topics End-->
