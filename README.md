@@ -25,6 +25,7 @@ This is a repository for my submissions to leet code
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Betty987/Leetcode/tree/master/0005-longest-palindromic-substring) |
+| [0053-maximum-subarray](https://github.com/Betty987/Leetcode/tree/master/0053-maximum-subarray) |
 | [0072-edit-distance](https://github.com/Betty987/Leetcode/tree/master/0072-edit-distance) |
 ## Prefix Sum
 |  |
@@ -41,6 +42,7 @@ This is a repository for my submissions to leet code
 | [0015-3sum](https://github.com/Betty987/Leetcode/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/Betty987/Leetcode/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/Betty987/Leetcode/tree/master/0018-4sum) |
+| [0053-maximum-subarray](https://github.com/Betty987/Leetcode/tree/master/0053-maximum-subarray) |
 | [0162-find-peak-element](https://github.com/Betty987/Leetcode/tree/master/0162-find-peak-element) |
 | [0219-contains-duplicate-ii](https://github.com/Betty987/Leetcode/tree/master/0219-contains-duplicate-ii) |
 | [0268-missing-number](https://github.com/Betty987/Leetcode/tree/master/0268-missing-number) |
@@ -160,4 +162,8 @@ This is a repository for my submissions to leet code
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/Betty987/Leetcode/tree/master/0268-missing-number) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/Betty987/Leetcode/tree/master/0053-maximum-subarray) |
 <!---LeetCode Topics End-->
