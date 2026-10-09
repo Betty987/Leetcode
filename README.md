@@ -9,6 +9,7 @@ This is a repository for my submissions to leet code
 ## String
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/Betty987/Leetcode/tree/master/0005-longest-palindromic-substring) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Betty987/Leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0020-valid-parentheses](https://github.com/Betty987/Leetcode/tree/master/0020-valid-parentheses) |
 | [0072-edit-distance](https://github.com/Betty987/Leetcode/tree/master/0072-edit-distance) |
@@ -23,6 +24,7 @@ This is a repository for my submissions to leet code
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/Betty987/Leetcode/tree/master/0005-longest-palindromic-substring) |
 | [0072-edit-distance](https://github.com/Betty987/Leetcode/tree/master/0072-edit-distance) |
 ## Prefix Sum
 |  |
@@ -114,6 +116,7 @@ This is a repository for my submissions to leet code
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/Betty987/Leetcode/tree/master/0005-longest-palindromic-substring) |
 | [0125-valid-palindrome](https://github.com/Betty987/Leetcode/tree/master/0125-valid-palindrome) |
 | [0287-find-the-duplicate-number](https://github.com/Betty987/Leetcode/tree/master/0287-find-the-duplicate-number) |
 ## Binary Search
@@ -129,4 +132,8 @@ This is a repository for my submissions to leet code
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/Betty987/Leetcode/tree/master/0287-find-the-duplicate-number) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/Betty987/Leetcode/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
