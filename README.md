@@ -47,6 +47,7 @@ This is a repository for my submissions to leet code
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Betty987/Leetcode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Betty987/Leetcode/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0162-find-peak-element](https://github.com/Betty987/Leetcode/tree/master/0162-find-peak-element) |
+| [0217-contains-duplicate](https://github.com/Betty987/Leetcode/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/Betty987/Leetcode/tree/master/0219-contains-duplicate-ii) |
 | [0268-missing-number](https://github.com/Betty987/Leetcode/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/Betty987/Leetcode/tree/master/0287-find-the-duplicate-number) |
@@ -62,6 +63,7 @@ This is a repository for my submissions to leet code
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Betty987/Leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Betty987/Leetcode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Betty987/Leetcode/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
+| [0217-contains-duplicate](https://github.com/Betty987/Leetcode/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/Betty987/Leetcode/tree/master/0219-contains-duplicate-ii) |
 | [0242-valid-anagram](https://github.com/Betty987/Leetcode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Betty987/Leetcode/tree/master/0268-missing-number) |
@@ -82,6 +84,7 @@ This is a repository for my submissions to leet code
 | [0015-3sum](https://github.com/Betty987/Leetcode/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/Betty987/Leetcode/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/Betty987/Leetcode/tree/master/0018-4sum) |
+| [0217-contains-duplicate](https://github.com/Betty987/Leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Betty987/Leetcode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Betty987/Leetcode/tree/master/0268-missing-number) |
 | [0389-find-the-difference](https://github.com/Betty987/Leetcode/tree/master/0389-find-the-difference) |
