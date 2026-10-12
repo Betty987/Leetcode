@@ -4,11 +4,17 @@ class Solution(object):
         :type nums: List[int]
         :rtype: bool
         """
-        counts={}
+        # counts={}
+        # for num in nums:
+        #     counts[num]=counts.get(num,0)+1
+        # for key,value in counts.items():
+        #     if value>=2:
+        #         return True
+        # return False
+        seen=set()
         for num in nums:
-            counts[num]=counts.get(num,0)+1
-        for key,value in counts.items():
-            if value>=2:
+            if num in seen:
                 return True
-        return False
+            seen.add(num)
 
+        return False
