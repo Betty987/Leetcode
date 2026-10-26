@@ -170,6 +170,7 @@ This is a repository for my submissions to leet code
 | [0015-3sum](https://github.com/Betty987/Leetcode/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/Betty987/Leetcode/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/Betty987/Leetcode/tree/master/0018-4sum) |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/Betty987/Leetcode/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0125-valid-palindrome](https://github.com/Betty987/Leetcode/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/Betty987/Leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Betty987/Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -224,6 +225,7 @@ This is a repository for my submissions to leet code
 ## Linked List
 |  |
 | ------- |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/Betty987/Leetcode/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/Betty987/Leetcode/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0876-middle-of-the-linked-list](https://github.com/Betty987/Leetcode/tree/master/0876-middle-of-the-linked-list) |
 ## Binary Search Tree
