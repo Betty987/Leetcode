@@ -18,6 +18,7 @@ This is a repository for my submissions to leet code
 | [0151-reverse-words-in-a-string](https://github.com/Betty987/Leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0242-valid-anagram](https://github.com/Betty987/Leetcode/tree/master/0242-valid-anagram) |
 | [0389-find-the-difference](https://github.com/Betty987/Leetcode/tree/master/0389-find-the-difference) |
+| [0539-minimum-time-difference](https://github.com/Betty987/Leetcode/tree/master/0539-minimum-time-difference) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Betty987/Leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/Betty987/Leetcode/tree/master/1209-remove-all-adjacent-duplicates-in-string-ii) |
 | [1537-maximum-score-after-splitting-a-string](https://github.com/Betty987/Leetcode/tree/master/1537-maximum-score-after-splitting-a-string) |
@@ -60,6 +61,7 @@ This is a repository for my submissions to leet code
 | [0287-find-the-duplicate-number](https://github.com/Betty987/Leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Betty987/Leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Betty987/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0539-minimum-time-difference](https://github.com/Betty987/Leetcode/tree/master/0539-minimum-time-difference) |
 | [0594-longest-harmonious-subsequence](https://github.com/Betty987/Leetcode/tree/master/0594-longest-harmonious-subsequence) |
 | [0643-maximum-average-subarray-i](https://github.com/Betty987/Leetcode/tree/master/0643-maximum-average-subarray-i) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Betty987/Leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -106,6 +108,7 @@ This is a repository for my submissions to leet code
 | [0349-intersection-of-two-arrays](https://github.com/Betty987/Leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Betty987/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0389-find-the-difference](https://github.com/Betty987/Leetcode/tree/master/0389-find-the-difference) |
+| [0539-minimum-time-difference](https://github.com/Betty987/Leetcode/tree/master/0539-minimum-time-difference) |
 | [0594-longest-harmonious-subsequence](https://github.com/Betty987/Leetcode/tree/master/0594-longest-harmonious-subsequence) |
 ## Sliding Window
 |  |
@@ -213,6 +216,7 @@ This is a repository for my submissions to leet code
 | [0013-roman-to-integer](https://github.com/Betty987/Leetcode/tree/master/0013-roman-to-integer) |
 | [0268-missing-number](https://github.com/Betty987/Leetcode/tree/master/0268-missing-number) |
 | [0509-fibonacci-number](https://github.com/Betty987/Leetcode/tree/master/0509-fibonacci-number) |
+| [0539-minimum-time-difference](https://github.com/Betty987/Leetcode/tree/master/0539-minimum-time-difference) |
 | [0633-sum-of-square-numbers](https://github.com/Betty987/Leetcode/tree/master/0633-sum-of-square-numbers) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Betty987/Leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 ## Divide and Conquer
