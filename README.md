@@ -72,6 +72,7 @@ This is a repository for my submissions to leet code
 | [0238-product-of-array-except-self](https://github.com/Betty987/Leetcode/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/Betty987/Leetcode/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/Betty987/Leetcode/tree/master/0287-find-the-duplicate-number) |
+| [0347-top-k-frequent-elements](https://github.com/Betty987/Leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/Betty987/Leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Betty987/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0539-minimum-time-difference](https://github.com/Betty987/Leetcode/tree/master/0539-minimum-time-difference) |
@@ -98,6 +99,7 @@ This is a repository for my submissions to leet code
 | [0219-contains-duplicate-ii](https://github.com/Betty987/Leetcode/tree/master/0219-contains-duplicate-ii) |
 | [0242-valid-anagram](https://github.com/Betty987/Leetcode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Betty987/Leetcode/tree/master/0268-missing-number) |
+| [0347-top-k-frequent-elements](https://github.com/Betty987/Leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/Betty987/Leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Betty987/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0389-find-the-difference](https://github.com/Betty987/Leetcode/tree/master/0389-find-the-difference) |
@@ -124,6 +126,7 @@ This is a repository for my submissions to leet code
 | [0217-contains-duplicate](https://github.com/Betty987/Leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Betty987/Leetcode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Betty987/Leetcode/tree/master/0268-missing-number) |
+| [0347-top-k-frequent-elements](https://github.com/Betty987/Leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/Betty987/Leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Betty987/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0389-find-the-difference](https://github.com/Betty987/Leetcode/tree/master/0389-find-the-difference) |
@@ -140,6 +143,7 @@ This is a repository for my submissions to leet code
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Betty987/Leetcode/tree/master/0169-majority-element) |
+| [0347-top-k-frequent-elements](https://github.com/Betty987/Leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0594-longest-harmonious-subsequence](https://github.com/Betty987/Leetcode/tree/master/0594-longest-harmonious-subsequence) |
 ## Stack
 |  |
@@ -257,6 +261,7 @@ This is a repository for my submissions to leet code
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/Betty987/Leetcode/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0169-majority-element](https://github.com/Betty987/Leetcode/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Betty987/Leetcode/tree/master/0215-kth-largest-element-in-an-array) |
+| [0347-top-k-frequent-elements](https://github.com/Betty987/Leetcode/tree/master/0347-top-k-frequent-elements) |
 ## Linked List
 |  |
 | ------- |
@@ -308,8 +313,14 @@ This is a repository for my submissions to leet code
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/Betty987/Leetcode/tree/master/0215-kth-largest-element-in-an-array) |
+| [0347-top-k-frequent-elements](https://github.com/Betty987/Leetcode/tree/master/0347-top-k-frequent-elements) |
 ## Quickselect
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/Betty987/Leetcode/tree/master/0215-kth-largest-element-in-an-array) |
+| [0347-top-k-frequent-elements](https://github.com/Betty987/Leetcode/tree/master/0347-top-k-frequent-elements) |
+## Bucket Sort
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/Betty987/Leetcode/tree/master/0347-top-k-frequent-elements) |
 <!---LeetCode Topics End-->
