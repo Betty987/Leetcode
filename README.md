@@ -32,6 +32,7 @@ This is a repository for my submissions to leet code
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Betty987/Leetcode/tree/master/0005-longest-palindromic-substring) |
 | [0053-maximum-subarray](https://github.com/Betty987/Leetcode/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/Betty987/Leetcode/tree/master/0055-jump-game) |
 | [0072-edit-distance](https://github.com/Betty987/Leetcode/tree/master/0072-edit-distance) |
 | [0198-house-robber](https://github.com/Betty987/Leetcode/tree/master/0198-house-robber) |
 | [0509-fibonacci-number](https://github.com/Betty987/Leetcode/tree/master/0509-fibonacci-number) |
@@ -56,6 +57,7 @@ This is a repository for my submissions to leet code
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Betty987/Leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0049-group-anagrams](https://github.com/Betty987/Leetcode/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/Betty987/Leetcode/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/Betty987/Leetcode/tree/master/0055-jump-game) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Betty987/Leetcode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Betty987/Leetcode/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Betty987/Leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
@@ -234,6 +236,7 @@ This is a repository for my submissions to leet code
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Betty987/Leetcode/tree/master/0011-container-with-most-water) |
+| [0055-jump-game](https://github.com/Betty987/Leetcode/tree/master/0055-jump-game) |
 ## Math
 |  |
 | ------- |
