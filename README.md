@@ -33,6 +33,7 @@ This is a repository for my submissions to leet code
 | [0005-longest-palindromic-substring](https://github.com/Betty987/Leetcode/tree/master/0005-longest-palindromic-substring) |
 | [0053-maximum-subarray](https://github.com/Betty987/Leetcode/tree/master/0053-maximum-subarray) |
 | [0072-edit-distance](https://github.com/Betty987/Leetcode/tree/master/0072-edit-distance) |
+| [0198-house-robber](https://github.com/Betty987/Leetcode/tree/master/0198-house-robber) |
 | [0509-fibonacci-number](https://github.com/Betty987/Leetcode/tree/master/0509-fibonacci-number) |
 ## Prefix Sum
 |  |
@@ -60,6 +61,7 @@ This is a repository for my submissions to leet code
 | [0162-find-peak-element](https://github.com/Betty987/Leetcode/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Betty987/Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/Betty987/Leetcode/tree/master/0169-majority-element) |
+| [0198-house-robber](https://github.com/Betty987/Leetcode/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/Betty987/Leetcode/tree/master/0200-number-of-islands) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Betty987/Leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/Betty987/Leetcode/tree/master/0217-contains-duplicate) |
