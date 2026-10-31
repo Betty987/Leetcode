@@ -39,6 +39,7 @@ This is a repository for my submissions to leet code
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/Betty987/Leetcode/tree/master/0238-product-of-array-except-self) |
+| [0560-subarray-sum-equals-k](https://github.com/Betty987/Leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [1537-maximum-score-after-splitting-a-string](https://github.com/Betty987/Leetcode/tree/master/1537-maximum-score-after-splitting-a-string) |
 | [2059-unique-length-3-palindromic-subsequences](https://github.com/Betty987/Leetcode/tree/master/2059-unique-length-3-palindromic-subsequences) |
 | [2358-number-of-ways-to-split-array](https://github.com/Betty987/Leetcode/tree/master/2358-number-of-ways-to-split-array) |
@@ -72,6 +73,7 @@ This is a repository for my submissions to leet code
 | [0349-intersection-of-two-arrays](https://github.com/Betty987/Leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Betty987/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0539-minimum-time-difference](https://github.com/Betty987/Leetcode/tree/master/0539-minimum-time-difference) |
+| [0560-subarray-sum-equals-k](https://github.com/Betty987/Leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [0594-longest-harmonious-subsequence](https://github.com/Betty987/Leetcode/tree/master/0594-longest-harmonious-subsequence) |
 | [0643-maximum-average-subarray-i](https://github.com/Betty987/Leetcode/tree/master/0643-maximum-average-subarray-i) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Betty987/Leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -97,6 +99,7 @@ This is a repository for my submissions to leet code
 | [0349-intersection-of-two-arrays](https://github.com/Betty987/Leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Betty987/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0389-find-the-difference](https://github.com/Betty987/Leetcode/tree/master/0389-find-the-difference) |
+| [0560-subarray-sum-equals-k](https://github.com/Betty987/Leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [0594-longest-harmonious-subsequence](https://github.com/Betty987/Leetcode/tree/master/0594-longest-harmonious-subsequence) |
 | [2059-unique-length-3-palindromic-subsequences](https://github.com/Betty987/Leetcode/tree/master/2059-unique-length-3-palindromic-subsequences) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/Betty987/Leetcode/tree/master/2215-find-the-difference-of-two-arrays) |
