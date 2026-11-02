@@ -160,6 +160,7 @@ This is a repository for my submissions to leet code
 | ------- |
 | [0020-valid-parentheses](https://github.com/Betty987/Leetcode/tree/master/0020-valid-parentheses) |
 | [0094-binary-tree-inorder-traversal](https://github.com/Betty987/Leetcode/tree/master/0094-binary-tree-inorder-traversal) |
+| [0143-reorder-list](https://github.com/Betty987/Leetcode/tree/master/0143-reorder-list) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Betty987/Leetcode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Betty987/Leetcode/tree/master/0145-binary-tree-postorder-traversal) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Betty987/Leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
@@ -216,6 +217,7 @@ This is a repository for my submissions to leet code
 | [0018-4sum](https://github.com/Betty987/Leetcode/tree/master/0018-4sum) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Betty987/Leetcode/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0125-valid-palindrome](https://github.com/Betty987/Leetcode/tree/master/0125-valid-palindrome) |
+| [0143-reorder-list](https://github.com/Betty987/Leetcode/tree/master/0143-reorder-list) |
 | [0151-reverse-words-in-a-string](https://github.com/Betty987/Leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Betty987/Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0287-find-the-duplicate-number](https://github.com/Betty987/Leetcode/tree/master/0287-find-the-duplicate-number) |
@@ -279,6 +281,7 @@ This is a repository for my submissions to leet code
 | [0002-add-two-numbers](https://github.com/Betty987/Leetcode/tree/master/0002-add-two-numbers) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Betty987/Leetcode/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/Betty987/Leetcode/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
+| [0143-reorder-list](https://github.com/Betty987/Leetcode/tree/master/0143-reorder-list) |
 | [0206-reverse-linked-list](https://github.com/Betty987/Leetcode/tree/master/0206-reverse-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/Betty987/Leetcode/tree/master/0876-middle-of-the-linked-list) |
 ## Binary Search Tree
@@ -294,6 +297,7 @@ This is a repository for my submissions to leet code
 | ------- |
 | [0002-add-two-numbers](https://github.com/Betty987/Leetcode/tree/master/0002-add-two-numbers) |
 | [0050-powx-n](https://github.com/Betty987/Leetcode/tree/master/0050-powx-n) |
+| [0143-reorder-list](https://github.com/Betty987/Leetcode/tree/master/0143-reorder-list) |
 | [0206-reverse-linked-list](https://github.com/Betty987/Leetcode/tree/master/0206-reverse-linked-list) |
 | [0509-fibonacci-number](https://github.com/Betty987/Leetcode/tree/master/0509-fibonacci-number) |
 ## Memoization
