@@ -250,6 +250,7 @@ This is a repository for my submissions to leet code
 | ------- |
 | [0002-add-two-numbers](https://github.com/Betty987/Leetcode/tree/master/0002-add-two-numbers) |
 | [0013-roman-to-integer](https://github.com/Betty987/Leetcode/tree/master/0013-roman-to-integer) |
+| [0050-powx-n](https://github.com/Betty987/Leetcode/tree/master/0050-powx-n) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Betty987/Leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0268-missing-number](https://github.com/Betty987/Leetcode/tree/master/0268-missing-number) |
 | [0509-fibonacci-number](https://github.com/Betty987/Leetcode/tree/master/0509-fibonacci-number) |
@@ -286,6 +287,7 @@ This is a repository for my submissions to leet code
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Betty987/Leetcode/tree/master/0002-add-two-numbers) |
+| [0050-powx-n](https://github.com/Betty987/Leetcode/tree/master/0050-powx-n) |
 | [0206-reverse-linked-list](https://github.com/Betty987/Leetcode/tree/master/0206-reverse-linked-list) |
 | [0509-fibonacci-number](https://github.com/Betty987/Leetcode/tree/master/0509-fibonacci-number) |
 ## Memoization
