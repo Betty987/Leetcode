@@ -59,6 +59,7 @@ This is a repository for my submissions to leet code
 | [0049-group-anagrams](https://github.com/Betty987/Leetcode/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/Betty987/Leetcode/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/Betty987/Leetcode/tree/master/0055-jump-game) |
+| [0056-merge-intervals](https://github.com/Betty987/Leetcode/tree/master/0056-merge-intervals) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Betty987/Leetcode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Betty987/Leetcode/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Betty987/Leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
@@ -123,6 +124,7 @@ This is a repository for my submissions to leet code
 | [0016-3sum-closest](https://github.com/Betty987/Leetcode/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/Betty987/Leetcode/tree/master/0018-4sum) |
 | [0049-group-anagrams](https://github.com/Betty987/Leetcode/tree/master/0049-group-anagrams) |
+| [0056-merge-intervals](https://github.com/Betty987/Leetcode/tree/master/0056-merge-intervals) |
 | [0169-majority-element](https://github.com/Betty987/Leetcode/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Betty987/Leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/Betty987/Leetcode/tree/master/0217-contains-duplicate) |
@@ -331,4 +333,8 @@ This is a repository for my submissions to leet code
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/Betty987/Leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/Betty987/Leetcode/tree/master/0451-sort-characters-by-frequency) |
+## Quicksort
+|  |
+| ------- |
+| [0056-merge-intervals](https://github.com/Betty987/Leetcode/tree/master/0056-merge-intervals) |
 <!---LeetCode Topics End-->
