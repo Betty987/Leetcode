@@ -89,6 +89,7 @@ This is a repository for my submissions to leet code
 | [2215-find-the-difference-of-two-arrays](https://github.com/Betty987/Leetcode/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2358-number-of-ways-to-split-array](https://github.com/Betty987/Leetcode/tree/master/2358-number-of-ways-to-split-array) |
 | [2465-shifting-letters-ii](https://github.com/Betty987/Leetcode/tree/master/2465-shifting-letters-ii) |
+| [2530-maximal-score-after-applying-k-operations](https://github.com/Betty987/Leetcode/tree/master/2530-maximal-score-after-applying-k-operations) |
 | [2691-count-vowel-strings-in-ranges](https://github.com/Betty987/Leetcode/tree/master/2691-count-vowel-strings-in-ranges) |
 ## Hash Table
 |  |
@@ -261,6 +262,7 @@ This is a repository for my submissions to leet code
 | [0011-container-with-most-water](https://github.com/Betty987/Leetcode/tree/master/0011-container-with-most-water) |
 | [0055-jump-game](https://github.com/Betty987/Leetcode/tree/master/0055-jump-game) |
 | [1962-remove-stones-to-minimize-the-total](https://github.com/Betty987/Leetcode/tree/master/1962-remove-stones-to-minimize-the-total) |
+| [2530-maximal-score-after-applying-k-operations](https://github.com/Betty987/Leetcode/tree/master/2530-maximal-score-after-applying-k-operations) |
 ## Math
 |  |
 | ------- |
@@ -346,6 +348,7 @@ This is a repository for my submissions to leet code
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Betty987/Leetcode/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0451-sort-characters-by-frequency](https://github.com/Betty987/Leetcode/tree/master/0451-sort-characters-by-frequency) |
 | [1962-remove-stones-to-minimize-the-total](https://github.com/Betty987/Leetcode/tree/master/1962-remove-stones-to-minimize-the-total) |
+| [2530-maximal-score-after-applying-k-operations](https://github.com/Betty987/Leetcode/tree/master/2530-maximal-score-after-applying-k-operations) |
 ## Quickselect
 |  |
 | ------- |
