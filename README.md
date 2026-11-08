@@ -35,6 +35,7 @@ This is a repository for my submissions to leet code
 | [0005-longest-palindromic-substring](https://github.com/Betty987/Leetcode/tree/master/0005-longest-palindromic-substring) |
 | [0053-maximum-subarray](https://github.com/Betty987/Leetcode/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/Betty987/Leetcode/tree/master/0055-jump-game) |
+| [0070-climbing-stairs](https://github.com/Betty987/Leetcode/tree/master/0070-climbing-stairs) |
 | [0072-edit-distance](https://github.com/Betty987/Leetcode/tree/master/0072-edit-distance) |
 | [0198-house-robber](https://github.com/Betty987/Leetcode/tree/master/0198-house-robber) |
 | [0509-fibonacci-number](https://github.com/Betty987/Leetcode/tree/master/0509-fibonacci-number) |
@@ -272,6 +273,7 @@ This is a repository for my submissions to leet code
 | [0007-reverse-integer](https://github.com/Betty987/Leetcode/tree/master/0007-reverse-integer) |
 | [0013-roman-to-integer](https://github.com/Betty987/Leetcode/tree/master/0013-roman-to-integer) |
 | [0050-powx-n](https://github.com/Betty987/Leetcode/tree/master/0050-powx-n) |
+| [0070-climbing-stairs](https://github.com/Betty987/Leetcode/tree/master/0070-climbing-stairs) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Betty987/Leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0268-missing-number](https://github.com/Betty987/Leetcode/tree/master/0268-missing-number) |
 | [0509-fibonacci-number](https://github.com/Betty987/Leetcode/tree/master/0509-fibonacci-number) |
@@ -317,6 +319,7 @@ This is a repository for my submissions to leet code
 ## Memoization
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/Betty987/Leetcode/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/Betty987/Leetcode/tree/master/0509-fibonacci-number) |
 ## Breadth-First Search
 |  |
