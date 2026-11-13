@@ -65,6 +65,7 @@ This is a repository for my submissions to leet code
 | [0053-maximum-subarray](https://github.com/Betty987/Leetcode/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/Betty987/Leetcode/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/Betty987/Leetcode/tree/master/0056-merge-intervals) |
+| [0074-search-a-2d-matrix](https://github.com/Betty987/Leetcode/tree/master/0074-search-a-2d-matrix) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Betty987/Leetcode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Betty987/Leetcode/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0128-longest-consecutive-sequence](https://github.com/Betty987/Leetcode/tree/master/0128-longest-consecutive-sequence) |
@@ -253,6 +254,7 @@ This is a repository for my submissions to leet code
 |  |
 | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Betty987/Leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [0074-search-a-2d-matrix](https://github.com/Betty987/Leetcode/tree/master/0074-search-a-2d-matrix) |
 | [0162-find-peak-element](https://github.com/Betty987/Leetcode/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Betty987/Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0268-missing-number](https://github.com/Betty987/Leetcode/tree/master/0268-missing-number) |
@@ -362,6 +364,7 @@ This is a repository for my submissions to leet code
 ## Matrix
 |  |
 | ------- |
+| [0074-search-a-2d-matrix](https://github.com/Betty987/Leetcode/tree/master/0074-search-a-2d-matrix) |
 | [0200-number-of-islands](https://github.com/Betty987/Leetcode/tree/master/0200-number-of-islands) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Betty987/Leetcode/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0994-rotting-oranges](https://github.com/Betty987/Leetcode/tree/master/0994-rotting-oranges) |
