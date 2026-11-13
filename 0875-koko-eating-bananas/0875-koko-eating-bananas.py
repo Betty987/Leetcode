@@ -8,7 +8,13 @@ class Solution(object):
         left,right=1,max(piles)
         while left<right:
             mid=(left+right)//2
-            hours= sum((p + mid-1)//mid for p in piles)
+            hours=0
+            for p in piles:
+                full_hours=p//mid  
+                if (p%mid)!=0: 
+                    full_hours+=1
+                hours+=full_hours
+
             if hours<=h: # mid works but find a speed slower
                 right=mid
             else:
