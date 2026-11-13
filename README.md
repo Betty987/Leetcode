@@ -41,6 +41,7 @@ This is a repository for my submissions to leet code
 | [0072-edit-distance](https://github.com/Betty987/Leetcode/tree/master/0072-edit-distance) |
 | [0198-house-robber](https://github.com/Betty987/Leetcode/tree/master/0198-house-robber) |
 | [0509-fibonacci-number](https://github.com/Betty987/Leetcode/tree/master/0509-fibonacci-number) |
+| [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Betty987/Leetcode/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -96,6 +97,7 @@ This is a repository for my submissions to leet code
 | [0994-rotting-oranges](https://github.com/Betty987/Leetcode/tree/master/0994-rotting-oranges) |
 | [1004-max-consecutive-ones-iii](https://github.com/Betty987/Leetcode/tree/master/1004-max-consecutive-ones-iii) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Betty987/Leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
+| [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Betty987/Leetcode/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [1642-furthest-building-you-can-reach](https://github.com/Betty987/Leetcode/tree/master/1642-furthest-building-you-can-reach) |
 | [1962-remove-stones-to-minimize-the-total](https://github.com/Betty987/Leetcode/tree/master/1962-remove-stones-to-minimize-the-total) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/Betty987/Leetcode/tree/master/2215-find-the-difference-of-two-arrays) |
@@ -167,6 +169,7 @@ This is a repository for my submissions to leet code
 | [0594-longest-harmonious-subsequence](https://github.com/Betty987/Leetcode/tree/master/0594-longest-harmonious-subsequence) |
 | [0643-maximum-average-subarray-i](https://github.com/Betty987/Leetcode/tree/master/0643-maximum-average-subarray-i) |
 | [1004-max-consecutive-ones-iii](https://github.com/Betty987/Leetcode/tree/master/1004-max-consecutive-ones-iii) |
+| [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Betty987/Leetcode/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 ## Counting
 |  |
 | ------- |
