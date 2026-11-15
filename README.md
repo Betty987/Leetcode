@@ -339,6 +339,7 @@ This is a repository for my submissions to leet code
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/Betty987/Leetcode/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0143-reorder-list](https://github.com/Betty987/Leetcode/tree/master/0143-reorder-list) |
 | [0206-reverse-linked-list](https://github.com/Betty987/Leetcode/tree/master/0206-reverse-linked-list) |
+| [0328-odd-even-linked-list](https://github.com/Betty987/Leetcode/tree/master/0328-odd-even-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/Betty987/Leetcode/tree/master/0876-middle-of-the-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/Betty987/Leetcode/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 ## Binary Search Tree
