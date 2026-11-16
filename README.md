@@ -101,6 +101,7 @@ This is a repository for my submissions to leet code
 | [0994-rotting-oranges](https://github.com/Betty987/Leetcode/tree/master/0994-rotting-oranges) |
 | [1004-max-consecutive-ones-iii](https://github.com/Betty987/Leetcode/tree/master/1004-max-consecutive-ones-iii) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Betty987/Leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
+| [1338-reduce-array-size-to-the-half](https://github.com/Betty987/Leetcode/tree/master/1338-reduce-array-size-to-the-half) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Betty987/Leetcode/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [1642-furthest-building-you-can-reach](https://github.com/Betty987/Leetcode/tree/master/1642-furthest-building-you-can-reach) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/Betty987/Leetcode/tree/master/1679-max-number-of-k-sum-pairs) |
@@ -137,6 +138,7 @@ This is a repository for my submissions to leet code
 | [0560-subarray-sum-equals-k](https://github.com/Betty987/Leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [0567-permutation-in-string](https://github.com/Betty987/Leetcode/tree/master/0567-permutation-in-string) |
 | [0594-longest-harmonious-subsequence](https://github.com/Betty987/Leetcode/tree/master/0594-longest-harmonious-subsequence) |
+| [1338-reduce-array-size-to-the-half](https://github.com/Betty987/Leetcode/tree/master/1338-reduce-array-size-to-the-half) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/Betty987/Leetcode/tree/master/1679-max-number-of-k-sum-pairs) |
 | [2059-unique-length-3-palindromic-subsequences](https://github.com/Betty987/Leetcode/tree/master/2059-unique-length-3-palindromic-subsequences) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/Betty987/Leetcode/tree/master/2215-find-the-difference-of-two-arrays) |
@@ -169,6 +171,7 @@ This is a repository for my submissions to leet code
 | [0539-minimum-time-difference](https://github.com/Betty987/Leetcode/tree/master/0539-minimum-time-difference) |
 | [0594-longest-harmonious-subsequence](https://github.com/Betty987/Leetcode/tree/master/0594-longest-harmonious-subsequence) |
 | [0881-boats-to-save-people](https://github.com/Betty987/Leetcode/tree/master/0881-boats-to-save-people) |
+| [1338-reduce-array-size-to-the-half](https://github.com/Betty987/Leetcode/tree/master/1338-reduce-array-size-to-the-half) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/Betty987/Leetcode/tree/master/1679-max-number-of-k-sum-pairs) |
 ## Sliding Window
 |  |
@@ -314,6 +317,7 @@ This is a repository for my submissions to leet code
 | [0011-container-with-most-water](https://github.com/Betty987/Leetcode/tree/master/0011-container-with-most-water) |
 | [0055-jump-game](https://github.com/Betty987/Leetcode/tree/master/0055-jump-game) |
 | [0881-boats-to-save-people](https://github.com/Betty987/Leetcode/tree/master/0881-boats-to-save-people) |
+| [1338-reduce-array-size-to-the-half](https://github.com/Betty987/Leetcode/tree/master/1338-reduce-array-size-to-the-half) |
 | [1642-furthest-building-you-can-reach](https://github.com/Betty987/Leetcode/tree/master/1642-furthest-building-you-can-reach) |
 | [1962-remove-stones-to-minimize-the-total](https://github.com/Betty987/Leetcode/tree/master/1962-remove-stones-to-minimize-the-total) |
 | [2530-maximal-score-after-applying-k-operations](https://github.com/Betty987/Leetcode/tree/master/2530-maximal-score-after-applying-k-operations) |
@@ -413,6 +417,7 @@ This is a repository for my submissions to leet code
 | [0347-top-k-frequent-elements](https://github.com/Betty987/Leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Betty987/Leetcode/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0451-sort-characters-by-frequency](https://github.com/Betty987/Leetcode/tree/master/0451-sort-characters-by-frequency) |
+| [1338-reduce-array-size-to-the-half](https://github.com/Betty987/Leetcode/tree/master/1338-reduce-array-size-to-the-half) |
 | [1642-furthest-building-you-can-reach](https://github.com/Betty987/Leetcode/tree/master/1642-furthest-building-you-can-reach) |
 | [1962-remove-stones-to-minimize-the-total](https://github.com/Betty987/Leetcode/tree/master/1962-remove-stones-to-minimize-the-total) |
 | [2530-maximal-score-after-applying-k-operations](https://github.com/Betty987/Leetcode/tree/master/2530-maximal-score-after-applying-k-operations) |
