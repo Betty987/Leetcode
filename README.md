@@ -40,6 +40,7 @@ This is a repository for my submissions to leet code
 | [0053-maximum-subarray](https://github.com/Betty987/Leetcode/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/Betty987/Leetcode/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/Betty987/Leetcode/tree/master/0062-unique-paths) |
+| [0064-minimum-path-sum](https://github.com/Betty987/Leetcode/tree/master/0064-minimum-path-sum) |
 | [0070-climbing-stairs](https://github.com/Betty987/Leetcode/tree/master/0070-climbing-stairs) |
 | [0072-edit-distance](https://github.com/Betty987/Leetcode/tree/master/0072-edit-distance) |
 | [0198-house-robber](https://github.com/Betty987/Leetcode/tree/master/0198-house-robber) |
@@ -71,6 +72,7 @@ This is a repository for my submissions to leet code
 | [0053-maximum-subarray](https://github.com/Betty987/Leetcode/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/Betty987/Leetcode/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/Betty987/Leetcode/tree/master/0056-merge-intervals) |
+| [0064-minimum-path-sum](https://github.com/Betty987/Leetcode/tree/master/0064-minimum-path-sum) |
 | [0074-search-a-2d-matrix](https://github.com/Betty987/Leetcode/tree/master/0074-search-a-2d-matrix) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Betty987/Leetcode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Betty987/Leetcode/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
@@ -413,6 +415,7 @@ This is a repository for my submissions to leet code
 ## Matrix
 |  |
 | ------- |
+| [0064-minimum-path-sum](https://github.com/Betty987/Leetcode/tree/master/0064-minimum-path-sum) |
 | [0074-search-a-2d-matrix](https://github.com/Betty987/Leetcode/tree/master/0074-search-a-2d-matrix) |
 | [0200-number-of-islands](https://github.com/Betty987/Leetcode/tree/master/0200-number-of-islands) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Betty987/Leetcode/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
