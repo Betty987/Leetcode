@@ -308,6 +308,7 @@ This is a repository for my submissions to leet code
 | [0287-find-the-duplicate-number](https://github.com/Betty987/Leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Betty987/Leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Betty987/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0374-guess-number-higher-or-lower](https://github.com/Betty987/Leetcode/tree/master/0374-guess-number-higher-or-lower) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Betty987/Leetcode/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0633-sum-of-square-numbers](https://github.com/Betty987/Leetcode/tree/master/0633-sum-of-square-numbers) |
 | [0875-koko-eating-bananas](https://github.com/Betty987/Leetcode/tree/master/0875-koko-eating-bananas) |
@@ -475,4 +476,8 @@ This is a repository for my submissions to leet code
 |  |
 | ------- |
 | [1051-height-checker](https://github.com/Betty987/Leetcode/tree/master/1051-height-checker) |
+## Interactive
+|  |
+| ------- |
+| [0374-guess-number-higher-or-lower](https://github.com/Betty987/Leetcode/tree/master/0374-guess-number-higher-or-lower) |
 <!---LeetCode Topics End-->
