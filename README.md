@@ -255,6 +255,7 @@ This is a repository for my submissions to leet code
 | [0230-kth-smallest-element-in-a-bst](https://github.com/Betty987/Leetcode/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Betty987/Leetcode/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/Betty987/Leetcode/tree/master/0515-find-largest-value-in-each-tree-row) |
+| [0743-network-delay-time](https://github.com/Betty987/Leetcode/tree/master/0743-network-delay-time) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/Betty987/Leetcode/tree/master/1448-count-good-nodes-in-binary-tree) |
 ## Binary Tree
 |  |
@@ -409,6 +410,7 @@ This is a repository for my submissions to leet code
 | [0207-course-schedule](https://github.com/Betty987/Leetcode/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/Betty987/Leetcode/tree/master/0210-course-schedule-ii) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/Betty987/Leetcode/tree/master/0515-find-largest-value-in-each-tree-row) |
+| [0743-network-delay-time](https://github.com/Betty987/Leetcode/tree/master/0743-network-delay-time) |
 | [0994-rotting-oranges](https://github.com/Betty987/Leetcode/tree/master/0994-rotting-oranges) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/Betty987/Leetcode/tree/master/1448-count-good-nodes-in-binary-tree) |
 ## Binary Lifting
@@ -439,6 +441,7 @@ This is a repository for my submissions to leet code
 | [0347-top-k-frequent-elements](https://github.com/Betty987/Leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Betty987/Leetcode/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0451-sort-characters-by-frequency](https://github.com/Betty987/Leetcode/tree/master/0451-sort-characters-by-frequency) |
+| [0743-network-delay-time](https://github.com/Betty987/Leetcode/tree/master/0743-network-delay-time) |
 | [1338-reduce-array-size-to-the-half](https://github.com/Betty987/Leetcode/tree/master/1338-reduce-array-size-to-the-half) |
 | [1642-furthest-building-you-can-reach](https://github.com/Betty987/Leetcode/tree/master/1642-furthest-building-you-can-reach) |
 | [1962-remove-stones-to-minimize-the-total](https://github.com/Betty987/Leetcode/tree/master/1962-remove-stones-to-minimize-the-total) |
@@ -476,6 +479,7 @@ This is a repository for my submissions to leet code
 | [0133-clone-graph](https://github.com/Betty987/Leetcode/tree/master/0133-clone-graph) |
 | [0207-course-schedule](https://github.com/Betty987/Leetcode/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/Betty987/Leetcode/tree/master/0210-course-schedule-ii) |
+| [0743-network-delay-time](https://github.com/Betty987/Leetcode/tree/master/0743-network-delay-time) |
 ## Counting Sort
 |  |
 | ------- |
@@ -497,4 +501,12 @@ This is a repository for my submissions to leet code
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/Betty987/Leetcode/tree/master/0207-course-schedule) |
+## Shortest Path
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/Betty987/Leetcode/tree/master/0743-network-delay-time) |
+## Dijkstra's Algorithm
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/Betty987/Leetcode/tree/master/0743-network-delay-time) |
 <!---LeetCode Topics End-->
