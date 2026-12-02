@@ -107,6 +107,7 @@ This is a repository for my submissions to leet code
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Betty987/Leetcode/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0875-koko-eating-bananas](https://github.com/Betty987/Leetcode/tree/master/0875-koko-eating-bananas) |
 | [0881-boats-to-save-people](https://github.com/Betty987/Leetcode/tree/master/0881-boats-to-save-people) |
+| [0976-largest-perimeter-triangle](https://github.com/Betty987/Leetcode/tree/master/0976-largest-perimeter-triangle) |
 | [0977-squares-of-a-sorted-array](https://github.com/Betty987/Leetcode/tree/master/0977-squares-of-a-sorted-array) |
 | [0994-rotting-oranges](https://github.com/Betty987/Leetcode/tree/master/0994-rotting-oranges) |
 | [1004-max-consecutive-ones-iii](https://github.com/Betty987/Leetcode/tree/master/1004-max-consecutive-ones-iii) |
@@ -184,6 +185,7 @@ This is a repository for my submissions to leet code
 | [0539-minimum-time-difference](https://github.com/Betty987/Leetcode/tree/master/0539-minimum-time-difference) |
 | [0594-longest-harmonious-subsequence](https://github.com/Betty987/Leetcode/tree/master/0594-longest-harmonious-subsequence) |
 | [0881-boats-to-save-people](https://github.com/Betty987/Leetcode/tree/master/0881-boats-to-save-people) |
+| [0976-largest-perimeter-triangle](https://github.com/Betty987/Leetcode/tree/master/0976-largest-perimeter-triangle) |
 | [0977-squares-of-a-sorted-array](https://github.com/Betty987/Leetcode/tree/master/0977-squares-of-a-sorted-array) |
 | [1051-height-checker](https://github.com/Betty987/Leetcode/tree/master/1051-height-checker) |
 | [1338-reduce-array-size-to-the-half](https://github.com/Betty987/Leetcode/tree/master/1338-reduce-array-size-to-the-half) |
@@ -344,6 +346,7 @@ This is a repository for my submissions to leet code
 | [0011-container-with-most-water](https://github.com/Betty987/Leetcode/tree/master/0011-container-with-most-water) |
 | [0055-jump-game](https://github.com/Betty987/Leetcode/tree/master/0055-jump-game) |
 | [0881-boats-to-save-people](https://github.com/Betty987/Leetcode/tree/master/0881-boats-to-save-people) |
+| [0976-largest-perimeter-triangle](https://github.com/Betty987/Leetcode/tree/master/0976-largest-perimeter-triangle) |
 | [1338-reduce-array-size-to-the-half](https://github.com/Betty987/Leetcode/tree/master/1338-reduce-array-size-to-the-half) |
 | [1642-furthest-building-you-can-reach](https://github.com/Betty987/Leetcode/tree/master/1642-furthest-building-you-can-reach) |
 | [1962-remove-stones-to-minimize-the-total](https://github.com/Betty987/Leetcode/tree/master/1962-remove-stones-to-minimize-the-total) |
@@ -363,6 +366,7 @@ This is a repository for my submissions to leet code
 | [0509-fibonacci-number](https://github.com/Betty987/Leetcode/tree/master/0509-fibonacci-number) |
 | [0539-minimum-time-difference](https://github.com/Betty987/Leetcode/tree/master/0539-minimum-time-difference) |
 | [0633-sum-of-square-numbers](https://github.com/Betty987/Leetcode/tree/master/0633-sum-of-square-numbers) |
+| [0976-largest-perimeter-triangle](https://github.com/Betty987/Leetcode/tree/master/0976-largest-perimeter-triangle) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Betty987/Leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 ## Divide and Conquer
 |  |
@@ -471,6 +475,7 @@ This is a repository for my submissions to leet code
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/Betty987/Leetcode/tree/master/0056-merge-intervals) |
+| [0976-largest-perimeter-triangle](https://github.com/Betty987/Leetcode/tree/master/0976-largest-perimeter-triangle) |
 ## Combinatorics
 |  |
 | ------- |
@@ -529,4 +534,8 @@ This is a repository for my submissions to leet code
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/Betty987/Leetcode/tree/master/0023-merge-k-sorted-lists) |
+## Polygons
+|  |
+| ------- |
+| [0976-largest-perimeter-triangle](https://github.com/Betty987/Leetcode/tree/master/0976-largest-perimeter-triangle) |
 <!---LeetCode Topics End-->
