@@ -1,12 +1,10 @@
-class Solution(object):
-    def twoSum(self, nums, target):
-        """
-        :type nums: List[int]
-        :type target: int
-        :rtype: List[int]
-        """
-        for i in range(len(nums)):
-            for j in range(i+1,len(nums)):
-                if nums[i]+nums[j]==target:
-                    return [i,j]
-        return []
+class Solution:
+    def twoSum(self, nums: list[int], target: int) -> list[int]:
+        seen = {} #value->index
+        for i,num in enumerate(nums):
+            if target-num in seen:
+                return [seen[target-num],i]
+            seen[num]=i
+
+#2-0
+#
