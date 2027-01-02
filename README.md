@@ -124,6 +124,7 @@ This is a repository for my submissions to leet code
 | [2358-number-of-ways-to-split-array](https://github.com/Betty987/Leetcode/tree/master/2358-number-of-ways-to-split-array) |
 | [2465-shifting-letters-ii](https://github.com/Betty987/Leetcode/tree/master/2465-shifting-letters-ii) |
 | [2530-maximal-score-after-applying-k-operations](https://github.com/Betty987/Leetcode/tree/master/2530-maximal-score-after-applying-k-operations) |
+| [2540-minimum-common-value](https://github.com/Betty987/Leetcode/tree/master/2540-minimum-common-value) |
 | [2691-count-vowel-strings-in-ranges](https://github.com/Betty987/Leetcode/tree/master/2691-count-vowel-strings-in-ranges) |
 ## Hash Table
 |  |
@@ -158,6 +159,7 @@ This is a repository for my submissions to leet code
 | [1679-max-number-of-k-sum-pairs](https://github.com/Betty987/Leetcode/tree/master/1679-max-number-of-k-sum-pairs) |
 | [2059-unique-length-3-palindromic-subsequences](https://github.com/Betty987/Leetcode/tree/master/2059-unique-length-3-palindromic-subsequences) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/Betty987/Leetcode/tree/master/2215-find-the-difference-of-two-arrays) |
+| [2540-minimum-common-value](https://github.com/Betty987/Leetcode/tree/master/2540-minimum-common-value) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -313,6 +315,7 @@ This is a repository for my submissions to leet code
 | [0977-squares-of-a-sorted-array](https://github.com/Betty987/Leetcode/tree/master/0977-squares-of-a-sorted-array) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/Betty987/Leetcode/tree/master/1679-max-number-of-k-sum-pairs) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/Betty987/Leetcode/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
+| [2540-minimum-common-value](https://github.com/Betty987/Leetcode/tree/master/2540-minimum-common-value) |
 ## Binary Search
 |  |
 | ------- |
@@ -332,6 +335,7 @@ This is a repository for my submissions to leet code
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Betty987/Leetcode/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0875-koko-eating-bananas](https://github.com/Betty987/Leetcode/tree/master/0875-koko-eating-bananas) |
 | [1004-max-consecutive-ones-iii](https://github.com/Betty987/Leetcode/tree/master/1004-max-consecutive-ones-iii) |
+| [2540-minimum-common-value](https://github.com/Betty987/Leetcode/tree/master/2540-minimum-common-value) |
 ## Pigeonhole Principle
 |  |
 | ------- |
